@@ -1,4 +1,4 @@
-Here you can find all the recipes for MatEx, just exchange any ingot/ore into the recipe shown (unless otherwise stated)
+Here you can find all the recipes for MatEx, just exchange any ingot/ore into the recipe shown (unless otherwise stated). All ores can be smelted or blasted however dusts can only be smelted.
 #### Mortar: 
 ![Image of mortar recipe.](https://i.imgur.com/9opO9UI.png)
 #### Blocks: 
