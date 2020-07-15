@@ -6,6 +6,8 @@ Here you can find all the recipes for MatEx, just exchange any ingot/ore into th
 #### Dusts: (shapeless) 
 ![Image of dust recipe 1.](https://i.imgur.com/6HHCFfP.png)
 ![Image of dust recipe 2.](https://i.imgur.com/oh7srj6.png)
+#### Fake/Artificial Slime:
+![Image of fake slime recipe.](https://i.imgur.com/R2W49J8.png)
 #### Coal/Charcoal Nugget: (shapeless) 
 ![Image of nugget recipe.](https://i.imgur.com/iE9igtx.png)
 ![Image of coal/charcoal recipe.](https://i.imgur.com/PH1Rw0b.png)
