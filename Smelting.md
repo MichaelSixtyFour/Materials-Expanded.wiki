@@ -1,4 +1,5 @@
 ## Smelting
+Here you can find all the smelting recipes for MatEx, just exchange any ingot/ore into the recipe shown (unless otherwise stated). All ores can be smelted or blasted however dusts can only be smelted.
 
 #### Dusts > Ingots
 ![Image of dusts smelting to ingots.](https://i.imgur.com/pf4OhJ0.png)
