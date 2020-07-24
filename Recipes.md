@@ -35,11 +35,3 @@ Wood and stone gears use a plank and cobblestone (respecitvely) in the center in
 ### Coal/Charcoal Nugget: (shapeless) 
 ![Image of nugget recipe.](https://i.imgur.com/iE9igtx.png)
 ![Image of coal/charcoal recipe.](https://i.imgur.com/PH1Rw0b.png)
-### Bronze Dust: (shapeless/can't be changed) 
-![Image of bronze dust recipe.](https://i.imgur.com/GT0FJDi.png)
-
-3 Copper Dust + 1 Tin Dust = 2 Bronze Dust 
-### Steel Dust: (shapeless/can't be changed) 
-![Image of steel dust recipe.](https://i.imgur.com/KHESIP5.png)
-
-3 Coal Dust + 1 Iron Dust = 2 Steel Dust
